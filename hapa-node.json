@@ -1,0 +1,14 @@
+{
+  "node_type": "hapa-llada-node",
+  "display_name": "Hapa LLaDA Node",
+  "description": "Local Apple Silicon LLaDA/MLX inference node with browser UI, loopback FastAPI surface, and lifecycle/completion CLI.",
+  "default_port": 8085,
+  "auth_type": "loopback_bearer_except_local_ui_generate",
+  "launch_config": {"command": "./hapa-llada-node serve --host 127.0.0.1 --port 8085", "cwd": "${HAPA_NODE_ROOT}"},
+  "capabilities": ["local-llada-inference", "model-status", "authenticated-completions", "screenshot", "local-operator-ui"],
+  "endpoints": {"health": "/health", "capabilities": "/capabilities", "models": "/v1/models", "completions": "/v1/completions", "screenshot": "/v1/screenshot"},
+  "cli": {"command": "hapa-llada-node", "entry": "hapa-llada-node", "commands": ["config", "health", "capabilities", "complete", "smoke-test", "self-test"]},
+  "ui": {"entry": "static/", "route": "/", "scope": "local operator inference UI"},
+  "parity": {"api": true, "cli": true, "ui": true, "scope": "Model-backed runtime health remains separate from source/manifest parity; do not trigger downloads or inference merely to document interfaces."},
+  "docs": {"readme": "README.md", "agents": "AGENTS.md", "interfaces": "docs/INTERFACES.md", "connectivity": "docs/HAPA_CONNECTIVITY.md"}
+}

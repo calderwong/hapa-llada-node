@@ -28,6 +28,15 @@
 - Related nodes: `hapa-chat-app`, `hapa_second_brain`, `hapa-lance-node`, `hapa-telemetry-node`, Hapa wiki, and Overwatch operations.
 - Model files and generated outputs belong in `hapa-vault` or local model caches, not Git.
 
+## Completion Commit Protocol
+
+- A source or documentation task is not complete until its intended changes are verified and recorded in a focused commit.
+- Before committing, inspect the worktree and staged diff, then stage only the files intended for the task.
+- Never commit credentials, runtime databases, logs, generated media, build outputs, private payloads, or workstation-specific absolute paths.
+- Use a focused commit message, preserve the repository's configured identity, and never rewrite global Git identity settings.
+- A commit does not authorize a push, merge, deployment, or other external action; those require the task's explicit authority.
+- If required verification fails, the task is not complete: keep the failure visible and report the blocker.
+
 ## Verification
 
 ```bash
