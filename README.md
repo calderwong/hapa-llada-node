@@ -2,6 +2,17 @@
 
 Local-first LLaDA 2.0 inference service for the Hapa node ecosystem.
 
+## Ownership and upstream attribution
+
+| Role | Source | What it owns |
+| --- | --- | --- |
+| Hapa LLaDA Node | This repository | Hapa service/auth, UI/API/CLI, lifecycle, local sampler/model-loading implementation, and ecosystem routing. |
+| LLaDA upstream | [inclusionAI/LLaDA2.0](https://github.com/inclusionAI/LLaDA2.0) and [inclusionAI/LLaDA2.0-mini](https://huggingface.co/inclusionAI/LLaDA2.0-mini) | The LLaDA 2.0 research, architecture, base model/weights, and upstream claims. |
+| MLX model conversion | [mlx-community/LLaDA2.0-mini-4bit](https://huggingface.co/mlx-community/LLaDA2.0-mini-4bit) | The default converted model weights and conversion metadata. |
+| MLX frameworks | [MLX](https://github.com/ml-explore/mlx) and [MLX LM](https://github.com/ml-explore/mlx-lm) | The Apple Silicon array/runtime and model tooling used by the node. |
+
+**Hapa relationship: Integrated + locally implemented adapter.** Hapa does not claim invention of LLaDA 2.0, its weights, the MLX conversion, or the MLX frameworks. Hapa-owned runtime code must remain described separately from those upstream assets and claims.
+
 ## Verified role
 
 Hapa LLaDA Node is a Python/FastAPI node that wraps a local Apple Silicon MLX implementation of LLaDA 2.0 and exposes it through:

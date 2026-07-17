@@ -5,6 +5,16 @@
 **Hardware Target:** Mac Studio (Apple Silicon M1/M2/M3 Max/Ultra)
 **Framework:** MLX (Apple's Machine Learning framework)
 
+## Ownership and source links
+
+- LLaDA 2.0 research and reference implementation: [inclusionAI/LLaDA2.0](https://github.com/inclusionAI/LLaDA2.0).
+- Base model: [inclusionAI/LLaDA2.0-mini](https://huggingface.co/inclusionAI/LLaDA2.0-mini).
+- Default MLX conversion: [mlx-community/LLaDA2.0-mini-4bit](https://huggingface.co/mlx-community/LLaDA2.0-mini-4bit), converted from the inclusionAI base model.
+- Frameworks: [MLX](https://github.com/ml-explore/mlx) and [MLX LM](https://github.com/ml-explore/mlx-lm).
+- Hapa-owned scope: the local node service, auth, UI/API/CLI, lifecycle, sampler/model-loading integration, and Hapa routing in `$HAPA_DESKTOP_ROOT/hapa-llada-node`.
+
+This note does not claim that Hapa invented LLaDA 2.0, produced the upstream weights, or created the MLX conversion.
+
 ## Overview
 LLaDA 2.0 marks a departure from traditional autoregressive (token-by-token) models. It uses a **diffusion process** to refine a masked sequence into a coherent response in parallel rounds. This allows for:
 - **Parallel Generation:** Potential for higher throughput.
@@ -20,7 +30,7 @@ LLaDA 2.0 marks a departure from traditional autoregressive (token-by-token) mod
     - `huggingface_hub`
 
 ## Availability
-The `mlx-community` on Hugging Face has converted LLaDA 2.0 models to MLX format (quantized).
+The [`mlx-community`](https://huggingface.co/mlx-community) organization on Hugging Face has converted LLaDA 2.0 models to MLX format (quantized).
 - **Mini (16B):** `mlx-community/LLaDA2.0-mini-4bit`, `6bit`, `8bit`
 - **Flash (100B+):** `mlx-community/LLaDA2.0-flash-4bit` (Requires significant RAM)
 
