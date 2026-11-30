@@ -273,3 +273,5 @@ Sovereign local LLM/completion node for LLaDA/MLX experiments with authenticated
 
 [Open the Hapa Node Atlas demo](https://calderwong.github.io/hapa-node-atlas/)
 <!-- HAPA_NODE_ATLAS_DEMO:END -->
+
+See the [interface contract](docs/INTERFACES.md) for local setup and behavior.

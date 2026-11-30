@@ -24,6 +24,7 @@ artifacts/runtime/
 *.log
 *.pid
 screenshot.png
+graphify-out/
 
 # Downloaded model snapshots / large local artifacts
 models/
