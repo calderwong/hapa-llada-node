@@ -1,5 +1,7 @@
 # Hapa LLaDA Node
 
+[Interface coverage and verification](docs/FEATURE_PARITY.md)
+
 Local-first LLaDA 2.0 inference service for the Hapa node ecosystem.
 
 ## Verified role
