@@ -1,4 +1,7 @@
 {
+  "id": "hapa-llada-node",
+  "name": "Hapa LLaDA Node",
+  "intention": "Local Apple Silicon LLaDA/MLX inference node with browser UI, loopback FastAPI surface, and lifecycle/completion CLI.",
   "node_type": "hapa-llada-node",
   "display_name": "Hapa LLaDA Node",
   "description": "Local Apple Silicon LLaDA/MLX inference node with browser UI, loopback FastAPI surface, and lifecycle/completion CLI.",
